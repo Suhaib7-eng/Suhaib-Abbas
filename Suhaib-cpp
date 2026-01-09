@@ -1,0 +1,43 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    // 1️⃣ نعلن المتغيرات
+    float consumption;   // استهلاك الكهرباء
+    float unitPrice;     // سعر الوحدة
+    float bill;          // الفاتورة النهائية
+
+    // 2️⃣ إدخال استهلاك الكهرباء
+    cout << "ادخل مقدار استهلاك الكهرباء: ";
+    cin >> consumption;
+
+    // 3️⃣ تحديد سعر الوحدة حسب الاستهلاك
+    if (consumption <= 100) {
+        unitPrice = 0.5;
+    }
+    else if (consumption <= 300) {
+        unitPrice = 0.75;
+    }
+    else {
+        unitPrice = 1.0;
+    }
+
+    // 4️⃣ حساب الفاتورة
+    bill = consumption * unitPrice;
+
+    // 5️⃣ طباعة النتائج
+    cout << "-------------------------" << endl;
+    cout << "الاستهلاك: " << consumption << endl;
+    cout << "سعر الوحدة: " << unitPrice << endl;
+    cout << "قيمة الفاتورة: " << bill << endl;
+
+    // 6️⃣ تقييم الاستهلاك
+    if (bill > 200) {
+        cout << "التقييم: استهلاك عالي" << endl;
+    }
+    else {
+        cout << "التقييم: استهلاك طبيعي" << endl;
+    }
+
+    return 0;
